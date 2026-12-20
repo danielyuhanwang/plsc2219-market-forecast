@@ -1,6 +1,6 @@
 # Agora: a prediction-market forecast of the 2026 US House and Senate elections
 
-Entry in the Yale PLSC 2219 2026 Election Forecast contest. Every race's Democratic two-party vote share is
+Entry in the Yale PLSC 2219 2026 Election Forecast contest betting on the accuracy of prediction markets. Every race's Democratic two-party vote share is
 forecast from Polymarket and Kalshi prices snapshotted on 2 November 2026, with past results used only to
 calibrate the map from prices to vote shares.
 
